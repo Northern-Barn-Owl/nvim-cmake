@@ -2,7 +2,7 @@ local output = {}
 
 local parser = require("parser")
 
-vim.api.nvim_set_hl(0, "CustomSuccess", {fg = "#198754"})
+vim.api.nvim_set_hl(0, "CustomSuccess", {fg = "#3F7965"})
 
 ---Open the file on error
 ---@param stderr table

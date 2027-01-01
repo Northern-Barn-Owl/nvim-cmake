@@ -9,7 +9,7 @@ local output = require("output")
 local function parseArgs(args)
 	local parsed = {}
 	local argument = {}
-	local quoted = true
+	local quoted = false
 
 	for char in args:gmatch(".") do
 		if char == '"' then
@@ -36,7 +36,7 @@ end
 ---@param root string Folder where compile_commands.json shoul be placed
 local function moveCompileCommands(build, root)
 	local source = build .. "/compile_commands.json"
-	local dest = root .. "compile_commands.json"
+	local dest = root .. "/compile_commands.json"
 
 	vim.uv.fs_rename(source, dest)
 
